@@ -1,0 +1,40 @@
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+secrets.h
+config_secrets.h
+
+# Node / Frontend / Backend
+node_modules/
+dist/
+build/
+.next/
+out/
+*.log
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Arduino / PlatformIO
+.pio/
+.vscode/ipch/
+*.hex
+*.elf
+*.bin
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Heavy video files (upload demo videos to YouTube/Loom/Drive and link in README)
+*.mp4
+*.mov
+*.avi
+*.mkv
