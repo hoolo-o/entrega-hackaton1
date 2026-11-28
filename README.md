@@ -15,18 +15,6 @@ En la ganadería extensiva argentina, el **cuatrerismo** (faena clandestina en e
 **¿A quién le sirve y por qué lo usaría?**
 A productores ganaderos medianos y grandes (200 a 5.000+ cabezas), encargados de campo y aseguradoras rurales. Con estrategia la estrategia económica, un campo de 300 cabezas invierte ~\$2,750 USD y **amortiza el sistema salvando 4 animales**, con infraestructura lista para sumar detección de celo, salud animal y monitoreo.
 
----
-
-## Solución (3 Capas)
-
-```mermaid
-flowchart LR
-    A["Collar Centinela\n(IMU 3-Ejes + Lazo Tamper)"] -->|"LoRa 433 MHz\nPaquete binario 14 B"| B["Mesh de Emergencia\n(CAD + Backoff por RSSI)"]
-    B --> C["Repetidor Solar\n(Molino / Poste alto)"]
-    C --> D["Gateway Casco\n(LoRa -> 4G / WiFi)"]
-    D --> E["Correlación de Manada\n(Filtro anti-falsas alarmas)"]
-    E --> F["Dashboard Web + Alerta\nTelegram / WhatsApp"]
-```
 
 1. **Detección en el Borde (Edge sin GPS):**
    - Calcula **ODBA** (*Overall Dynamic Body Acceleration*), picos de impacto, inclinacion e inmovilidad (diferenciando rumia/descanso de muerte o collar caído).
@@ -41,7 +29,7 @@ flowchart LR
 ---
 TODO prototipado
 
-| Componente | Prototipo | Versión Producción (Escala) | Por qué el componente |
+| Componente | Prototipo | Versión Producción (Escala) | Por qué |
 | :--- | :--- | :--- | :--- |
 | **MCU + Radio** | ESP8266 + LoRa Ra-02 (SX1278 433 MHz) | **STM32WL (RAK3172)** o STM32L0 + **SX1262** | Elimina consumo de WiFi y reduce RX a la mitad (~4.6 mA). |
 | **Sensor** | MPU6050 (solo acelerómetro) | **LIS3DH / LIS2DW12** (~6 µA a 25 Hz) | Despierta al MCU por interrupción hardware; sin giroscopio innecesario. |
