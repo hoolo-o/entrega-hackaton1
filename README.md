@@ -1,6 +1,7 @@
 Detección Temprana de Cuatrerismo con IoT + Red Mesh LoRa
 
 > **Sistema descentralizado de ultra-bajo costo para detectar faena in-situ y arreo nocturno en grandes extensiones de campo, sin señal celular ni GPS.**
+>
 > **TODO** utilizar lecturas de movimiento para predecir celo y posibles enfermedades - avisos bot telegram o whatsapp
 
 ---
