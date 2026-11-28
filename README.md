@@ -1,12 +1,12 @@
 Detección Temprana de Cuatrerismo con IoT + Red Mesh LoRa
 
 > **Sistema descentralizado de ultra-bajo costo para detectar faena in-situ y arreo nocturno en grandes extensiones de campo, sin señal celular ni GPS.**
-> TODO utilizar lecturas de movimiento para predecir celo y posibles enfermedades - avisos bot telegram o whatsapp
+> **TODO** utilizar lecturas de movimiento para predecir celo y posibles enfermedades - avisos bot telegram o whatsapp
 
 ---`
 ---
 
-##El Problema y a Quién le Sirve
+**El Problema**
 
 En la ganadería extensiva argentina, el **cuatrerismo** (faena clandestina en el potrero o arreo nocturno hacia camiones jaula) y las muertes no detectadas representan pérdidas críticas:
 - Un solo novillo o vaca adulta vale **~\$800 USD**; un camión jaula robado supera los **\$20,000 USD** en una sola noche.
